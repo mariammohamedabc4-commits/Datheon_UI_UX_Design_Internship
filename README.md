@@ -25,12 +25,18 @@ Figma.
 
 A reusable component library for the wallet app, built in Figma on a dedicated "Design System" page. The file is organized and ready to publish as a library.
 
-- Figma file: PASTE_YOUR_FIGMA_LINK_HERE (Design System page)
+- Figma file: https://www.figma.com/design/0UOkAmMdqMt4I9fQZzvVE4/Datheon---Task-1---Fintech-Wallet?node-id=0-1&p=f (open the "Design System" page)
+
+![Design System Overview](Task2_Design_System/Overview.png)
 
 ### 1. Colors and Cover
+12 Color Styles for surfaces, text, actions, and feedback.
+
 ![Cover and Colors](Task2_Design_System/1_Cover_Colors.png)
 
 ### 2. Typography Scale
+Six Inter text styles, from display headlines to captions.
+
 ![Typography](Task2_Design_System/2_Typography.png)
 
 ### 3. Buttons (Auto Layout Variants)
