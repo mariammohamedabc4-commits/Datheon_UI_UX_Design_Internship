@@ -25,8 +25,7 @@ Figma.
 
 A reusable component library for the wallet app, built in Figma on a dedicated "Design System" page. The file is organized and ready to publish as a library.
 
-- Figma file: https://www.figma.com/design/0UOkAmMdqMt4I9fQZzvVE4/Datheon---Fintech-Wallet---Design-System?node-id=28-120 (open the "Design System" page)
-
+Figma file: https://www.figma.com/design/0UOkAmMdqMt4I9fQZzvVE4/Datheon---Fintech-Wallet---Design-System?node-id=28-120 (open the "Design System" page)
 ![Design System Overview](Task2_Design_System/Overview.png)
 
 ### 1. Colors and Cover
